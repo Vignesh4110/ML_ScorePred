@@ -1,7 +1,7 @@
-import app as st
+import streamlit as st
 import joblib
 
-# Load the model and scaler
+# Load the mopipdel and scaler
 model = joblib.load("linear_regression_model.pkl")
 scaler = joblib.load("scaler.pkl")
 
